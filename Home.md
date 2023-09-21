@@ -7,6 +7,22 @@ For now this will be a random collection of publicly available notes for the dev
 - More secure way of storing credentials (both user credentials and tokens)
 - Support additional authentication schemes (e.g. OAuth2, etc.)
 
+## Rationale
+
+Currently when using conda, if you want use a channel that requires the use HTTP Basic Authentication, you need to store your user
+credentials in your `.condarc` file:
+
+```yaml
+channels:
+  - https://username:password@example.com/channel
+```
+
+The example above has one primary problem: storing credentials in clear text. This is a practice that is frowned upon generally and one we should avoid if possible.
+
+The conda-auth project aims to solve this problem by storing credentials in an encrypted and password protected manner. This is accomplished by introducing a dependency on they [keyring project](https://github.com/jaraco/keyring). This Python library uses the underlying secret store mechanism for many types of desktop operating systems, including Windows, OSX and Linux.
+
+Using this plugin will then ensure that users are storing their user credentials in a safer manner.
+
 ## Release plans
 
 - [Initial release 0.1.0](https://github.com/conda-incubator/conda-auth/wiki/Initial-release-0.1.0)
