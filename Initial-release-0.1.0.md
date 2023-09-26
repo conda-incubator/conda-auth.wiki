@@ -9,12 +9,12 @@ Below are a list of features we consider the minimal amount to release with:
 - A readable README (README should clearly state what the project is; what it's for and how to use it)
 - Desktop support for Windows, OSX and Linux (basically exactly what our dependency [keyring](https://github.com/jaraco/keyring) supports).
 - HTTP Basic Authentication support
-- OAuth2 support
 - Unit test coverage
 
 ### Nice to haves
 
 - Full integration tests; this will be particularly use for testing OAuth2 workflows.
+- OAuth2 support
 
 ## Beyond the initial release
 
