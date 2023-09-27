@@ -28,4 +28,4 @@ Using this plugin will then ensure that users are storing their user credentials
 ## Release plans
 
 - [Initial release 0.0.1](https://github.com/conda-incubator/conda-auth/wiki/Initial-release-0.1.0)
-- [Second release: 0.0.2]()
+- [Second release: 0.0.2](https://github.com/conda-incubator/conda-auth/wiki/Second-release:-0.0.2)
